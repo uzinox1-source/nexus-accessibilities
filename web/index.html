@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151824">
+  <meta name="description" content="Nexus Accessibility desktop companion">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>Nexus Accessibility</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #151824; color: #f5f7ff; }
+    main { max-width: 42rem; padding: 2rem; text-align: center; }
+    h1 { font-size: clamp(2rem, 8vw, 4.5rem); margin-bottom: .5rem; }
+    p { color: #bdc5df; line-height: 1.6; }
+    code { background: #262b40; padding: .2rem .45rem; border-radius: .35rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Nexus Accessibility</h1>
+    <p>Install this companion on your phone or desktop. Native input control is available only from the Windows desktop application.</p>
+    <p>Open the app, choose <strong>Install</strong> from the browser menu, or use <strong>Add to Home screen</strong>.</p>
+  </main>
+  <script>
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js");
+  </script>
+</body>
+</html>

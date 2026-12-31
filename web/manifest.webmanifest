@@ -1,0 +1,17 @@
+{
+  "name": "Nexus Accessibility",
+  "short_name": "Nexus Access",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#151824",
+  "theme_color": "#151824",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
